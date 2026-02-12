@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Image Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="header">
+        <h1>Image Generator</h1>
+        <p>Search your favourite image here!..</p>
+
+        <div class="search-box">
+            <input type="text" placeholder="Enter image name..." id="searchInput">
+            <button onclick="generateImage()">Generate Image</button>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="card">
+
+            <div class="image-section">
+                <img src="assets/preview.png" id="previewImage" alt="Preview">
+            </div>
+
+            <div class="content-section">
+                <h2 id="imageTitle">CAT</h2>
+                <p id="imageDescription">
+                    white and brown cat on green grass during daytime
+                </p>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
